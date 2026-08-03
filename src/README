@@ -2,7 +2,7 @@ Name: Derek Sung
 Section: 14560
 UFL email: d.sung@ufl.edu
 System: Windows 11 Home
-SFML Version = 3.1.0
-IDE = Clion 2026 1.1
 Compiler: MinGW G++ 15.2.0
-Description: Minesweeper Project 3 COP3503C
+SFML Version: 3.1.0
+IDE: Clion 2026 1.1
+Other notes:
